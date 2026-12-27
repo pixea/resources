@@ -1,0 +1,48 @@
+/* Generated from brand/brand.json. Change it there, then run npm run build. */
+:root {
+  --brand-blue: #3269ff;
+  --brand-pink: #f43072;
+  --brand-yellow: #f4b63a;
+  --brand-ink: #0a0a0a;
+  --ink: #14161c;
+  --muted: #454a55;
+  --page: #ffffff;
+  --surface: #eff2f8;
+  --tint: #e6edff;
+  --line: #d9dee7;
+  --edge: #727988;
+  --action: #1c47c7;
+  --action-hover: #163aa8;
+  --on-action: #ffffff;
+  --link: #173ba8;
+  --danger: #98121d;
+  --danger-tint: #fdecee;
+  --ok: #0a5c36;
+  --control: 2.75rem;
+  --radius-field: 0.75rem;
+  --radius-button: 0.875rem;
+  --radius-panel: 1.25rem;
+  --font-heading: "Raleway Variable", Raleway, system-ui, sans-serif;
+  --font-body: system-ui, -apple-system, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+}
+.dark {
+  --ink: #f3f4f7;
+  --muted: #bcc2cd;
+  --page: #111111;
+  --surface: #1c1e24;
+  --tint: #1a2744;
+  --line: #32363f;
+  --edge: #858c9b;
+  --action: #a9c6ff;
+  --action-hover: #c6d9ff;
+  --on-action: #0a1533;
+  --link: #a9c6ff;
+  --danger: #ffabb0;
+  --danger-tint: #3a1518;
+  --ok: #86dfac;
+}
+@media (pointer: coarse) {
+  :root {
+    --control: 3rem;
+  }
+}
