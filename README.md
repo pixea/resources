@@ -14,8 +14,8 @@ npm install https://codeload.github.com/pixea/resources/tar.gz/refs/tags/v1.0.0
 ```
 
 ```css
-@import "@pixea/brand/fonts.css";
-@import "@pixea/brand/brand.css";
+@import "@pixea/brand/dist/fonts.css";
+@import "@pixea/brand/dist/brand.css";
 
 h1 { font-family: var(--font-heading); }
 .button { background: var(--action); color: var(--on-action); }
