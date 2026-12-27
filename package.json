@@ -1,0 +1,35 @@
+{
+  "name": "@pixea/brand",
+  "version": "1.0.0",
+  "description": "Pixea's logos, colours, fonts and app icons for every site and app",
+  "private": true,
+  "type": "module",
+  "license": "SEE LICENSE IN LICENSE",
+  "repository": "github:pixea/resources",
+  "exports": {
+    ".": {
+      "types": "./dist/index.d.ts",
+      "default": "./dist/index.js"
+    },
+    "./brand.css": "./dist/brand.css",
+    "./fonts.css": "./dist/fonts.css",
+    "./brand.json": "./brand/brand.json",
+    "./dist/*": "./dist/*"
+  },
+  "sideEffects": [
+    "*.css"
+  ],
+  "files": [
+    "dist",
+    "brand/brand.json"
+  ],
+  "scripts": {
+    "build": "node scripts/build.mjs",
+    "test": "node --test"
+  },
+  "devDependencies": {
+    "fontkit": "2.0.4",
+    "sharp": "0.34.5",
+    "wawoff2": "2.0.1"
+  }
+}

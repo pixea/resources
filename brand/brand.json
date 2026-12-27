@@ -1,0 +1,60 @@
+{
+  "colors": {
+    "blue": "#3269ff",
+    "pink": "#f43072",
+    "yellow": "#f4b63a",
+    "ink": "#0a0a0a"
+  },
+  "print": {
+    "profile": "PSO Coated v3 (FOGRA51)",
+    "blue": [85, 62, 0, 0],
+    "pink": [0, 89, 29, 0],
+    "yellow": [0, 30, 80, 0],
+    "ink": [0, 0, 0, 100]
+  },
+  "themes": {
+    "light": {
+      "ink": "#14161c",
+      "muted": "#454a55",
+      "page": "#ffffff",
+      "surface": "#eff2f8",
+      "tint": "#e6edff",
+      "line": "#d9dee7",
+      "edge": "#727988",
+      "action": "#1c47c7",
+      "action-hover": "#163aa8",
+      "on-action": "#ffffff",
+      "link": "#173ba8",
+      "danger": "#98121d",
+      "danger-tint": "#fdecee",
+      "ok": "#0a5c36"
+    },
+    "dark": {
+      "ink": "#f3f4f7",
+      "muted": "#bcc2cd",
+      "page": "#111111",
+      "surface": "#1c1e24",
+      "tint": "#1a2744",
+      "line": "#32363f",
+      "edge": "#858c9b",
+      "action": "#a9c6ff",
+      "action-hover": "#c6d9ff",
+      "on-action": "#0a1533",
+      "link": "#a9c6ff",
+      "danger": "#ffabb0",
+      "danger-tint": "#3a1518",
+      "ok": "#86dfac"
+    }
+  },
+  "fonts": {
+    "heading": "\"Raleway Variable\", Raleway, system-ui, sans-serif",
+    "body": "system-ui, -apple-system, \"Segoe UI\", Roboto, \"Helvetica Neue\", Arial, sans-serif"
+  },
+  "shape": {
+    "control": "2.75rem",
+    "control-touch": "3rem",
+    "radius-field": "0.75rem",
+    "radius-button": "0.875rem",
+    "radius-panel": "1.25rem"
+  }
+}
